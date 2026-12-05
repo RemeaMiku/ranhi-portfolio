@@ -10,14 +10,14 @@
     <link rel="apple-touch-icon" href="../images/favicon.png" />
     <script src="../theme.js?v=20261123-1"></script>
     <style>html[data-i18n-state="loading"] body { visibility: hidden; }</style>
-    <script src="../i18n.js?v=20261128-decorator"></script>
+    <script src="../i18n.js?v=20261206-song-cards"></script>
     <script src="../anniversary-music.js?v=20261007-1" defer></script>
     <script src="../anniversary-books.js?v=20261112-5" defer></script>
     <script src="../logo-reveal.js?v=20261005-2" defer></script>
     <link rel="stylesheet" href="../style.css?v=20261127-2" />
     <link rel="stylesheet" href="../theme.css?v=20261124-1" />
     <link rel="stylesheet" href="../i18n.css?v=20261124-1" />
-    <link rel="stylesheet" href="../anniversary.css?v=20261127-2" />
+    <link rel="stylesheet" href="../anniversary.css?v=20261206-song-cards" />
     <link rel="stylesheet" href="../image-viewer.css?v=20261112-1" />
     <script src="../image-viewer.js?v=20261112-1" defer></script>
     <link rel="stylesheet" href="../atmosphere.css?v=20261124-3" />
@@ -152,7 +152,7 @@
               </div>
               <dl class="song-credits">
                 <div><dt data-i18n="songCreditMusic">Music / P</dt><dd>黒うさP / WhiteFlame</dd></div>
-                <div><dt data-i18n="songCreditDesign">Costume design</dt><dd>一斗まる <span class="song-costume" lang="ja">壱ノ桜・桜花</span></dd></div>
+                <div><dt data-i18n="songCreditDesign">Costume design</dt><dd>一斗まる <span class="song-costume" data-i18n="song01Costume">Ichi-no-Sakura Blossom</span></dd></div>
               </dl>
               <div class="song-source-links">
                 <a href="https://www.nicovideo.jp/watch/sm15630734" target="_blank" rel="noopener noreferrer" data-i18n="songOriginalLink">Listen to the original</a>
@@ -167,7 +167,7 @@
               <p data-i18n="song01Note1">About ten years ago, I happened across a Project DIVA video of Senbonzakura on a music platform. At first, I was simply drawn to the character on screen and wanted to know who she was. That curiosity led me to Hatsune Miku. Looking back, that chance encounter was the beginning of these ten years.</p>
               <p data-i18n="song01Note2">On September 17, 2026, Senbonzakura marked fifteen years since its original upload to Niconico. The familiar melody still moves me. Its interweaving of old and new imagery also brings to mind the way tradition and modernity coexist in Japan, and the everyday lives of ordinary people through changing times.</p>
               <p data-i18n="song01Note3">In these unsettled times, I value all the more the simple freedom to listen to music, draw, and get to know one another in peace. I sincerely hope that young people in Japan and around the world can find more ways to connect and fewer barriers between them; that they have the courage to protect their homes and peace in the face of oppression and violence; and that they remain curious and open to new things.</p>
-              <p class="series-credit" data-i18n="song01Credit">Creative collaboration: あさひクロイ contributed to part of the creative process for this illustration. My sincere thanks for the thoughtful guidance.</p>
+              <p class="series-credit" data-i18n="asahiCollaborationCredit">Creative collaboration: あさひクロイ contributed to part of the creative process for this illustration. My sincere thanks for the thoughtful guidance.</p>
             </div>
           </section>
           <figure class="series-album decorator" id="song02" aria-labelledby="song02-title">
@@ -175,8 +175,11 @@
             <div class="record-sleeve">
               <span class="record-disc" aria-hidden="true"><span>02</span></span>
               <div class="series-album-art">
-                <a class="series-art-link" href="../images/02-decorator-silhouette.webp">
-                  <img src="../images/02-decorator-silhouette.webp" width="1600" height="1600" loading="lazy" decoding="async" alt="DECORATOR — Miku’s teal silhouette with outstretched arms against a midnight-blue background" />
+                <a class="series-art-link" href="../images/02-decorator.webp?v=20261206-date">
+                  <img src="../images/02-decorator.webp?v=20261206-date"
+                  srcset="../images/02-decorator-800.webp?v=20261206-date 800w, ../images/02-decorator-1280.webp?v=20261206-date 1280w, ../images/02-decorator.webp?v=20261206-date 2560w"
+                  sizes="(max-width: 760px) 100vw, (min-width: 1292px) 732px, 60vw"
+                  width="2560" height="2560" alt="Miku opens her arms beneath the stars, her Orange Blossom ribbons curling through the confetti." loading="lazy" decoding="async" />
                 </a>
               </div>
               <p class="record-catalog" lang="en"><span>M&amp;R 10TH</span><span>02</span></p>
@@ -186,17 +189,51 @@
                 <span class="series-album-number" aria-hidden="true">02</span>
                 <h4 id="song02-title" lang="en">DECORATOR</h4>
               </div>
-              <p class="decorator-status"><span class="decorator-status-dot" aria-hidden="true"></span><span data-i18n="song02Status">Next illustration</span></p>
-              <p class="series-album-note" data-i18n="song02PreviewNote">The next song in the series is DECORATOR. Illustration coming soon.</p>
               <dl class="song-credits">
                 <div><dt data-i18n="songCreditMusic">Music / P</dt><dd>kz (livetune)</dd></div>
-                <div><dt data-i18n="songCreditDesign">Costume design</dt><dd>Nidy-2D- <span class="song-costume" lang="ja">オレンジブロッサム</span></dd></div>
+                <div><dt data-i18n="songCreditDesign">Costume design</dt><dd>Nidy-2D- <span class="song-costume" data-i18n="song02Costume">Orange Blossom</span></dd></div>
               </dl>
               <div class="song-source-links">
                 <a href="https://www.youtube.com/watch?v=zweVJrnE1uY" target="_blank" rel="noopener noreferrer" data-i18n="songOriginalLink">Listen to the original</a>
                 <a href="https://info.miku.sega.jp/4643" target="_blank" rel="noopener noreferrer" data-i18n="songDesignLink">Official costume details</a>
               </div>
+              <p class="series-art-date"><time datetime="2026-12-05">2026.12.05</time></p>
               <span class="decorator-rhythm" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            </figcaption>
+          </figure>
+          <section class="song-liner-notes" aria-labelledby="song02-notes-title">
+            <div><p class="eyebrow" lang="en">LINER NOTES</p><h5 id="song02-notes-title" data-i18n="song02NotesTitle">Drawing Orange Blossom again</h5></div>
+            <div class="song-liner-copy">
+              <p data-i18n="song02Note1">My first figure was Miku in her Orange Blossom outfit from Project DIVA. It’s still the most expensive one I own. My mum bought it for me after I did well on an exam. I remember turning it around in my hands, looking at the ruffles on the skirt and following every twist in the ribbons.</p>
+              <p data-i18n="song02Note2">Five years ago, when I was just learning to draw on a tablet, I set that figure in front of me and drew it. This is the first time I’ve drawn her in that outfit since. Put the two pictures side by side and you can see where those five years of practice went.</p>
+              <p data-i18n="song02Note3">kz (livetune) is one of my favourite producers. At university, whenever my club friends and I went out for karaoke, I’d put DECORATOR in the queue almost every time. I love the idea that even a quiet voice can reach someone who needs to hear it. Sometimes I wonder whether my drawings stand out. Then I imagine someone far away stopping to look at one, maybe even finding something in it they love. That thought keeps me drawing.</p>
+              <p class="series-credit" data-i18n="asahiCollaborationCredit">Creative collaboration: あさひクロイ contributed to part of the creative process for this illustration. My sincere thanks for the thoughtful guidance.</p>
+            </div>
+          </section>
+          <figure class="series-album sweet-devil" id="song03" aria-labelledby="song03-title">
+            <div class="record-sleeve">
+              <span class="record-disc" aria-hidden="true"><span>03</span></span>
+              <div class="series-album-art">
+                <a class="series-art-link" href="../images/03-sweet-devil-preview.svg">
+                  <img src="../images/03-sweet-devil-preview.svg" width="960" height="960" loading="lazy" decoding="async" alt="Sweet Devil preview sleeve with a metallic pink heart, horns and a pointed tail." />
+                </a>
+              </div>
+              <p class="record-catalog" lang="en"><span>M&amp;R 10TH</span><span>03</span></p>
+            </div>
+            <figcaption class="series-album-copy">
+              <div class="song-edition-heading">
+                <span class="series-album-number" aria-hidden="true">03</span>
+                <h4 id="song03-title" lang="en">Sweet Devil</h4>
+              </div>
+              <dl class="song-credits">
+                <div><dt data-i18n="songCreditMusic">Music / P</dt><dd>八王子P</dd></div>
+                <div><dt data-i18n="songCreditDesign">Costume design</dt><dd>saitom <span class="song-costume" data-i18n="song03Costume">Honey Whip</span></dd></div>
+              </dl>
+              <div class="song-source-links">
+                <a href="https://www.nicovideo.jp/watch/sm9711503" target="_blank" rel="noopener noreferrer" data-i18n="songOriginalLink">Listen to the original</a>
+                <a href="https://info.miku.sega.jp/1991" target="_blank" rel="noopener noreferrer" data-i18n="songDesignLink">Official costume details</a>
+              </div>
+              <p class="series-art-date sweet-devil-status" data-i18n="song03Preview">Artwork preview</p>
             </figcaption>
           </figure>
           </div>
@@ -246,7 +283,7 @@
     <footer class="footer container">
       <div class="footer-meta">
         <span lang="en">RANHI / ILLUSTRATION PORTFOLIO</span>
-        <span class="last-updated"><span data-i18n="lastUpdated">Last updated</span> · <time data-last-updated datetime="2026-11-28">November 28, 2026</time></span>
+        <span class="last-updated"><span data-i18n="lastUpdated">Last updated</span> · <time data-last-updated datetime="2026-12-06">December 6, 2026</time></span>
       </div>
       <div class="footer-signoff">
         <span>© 2026 RANHI</span>

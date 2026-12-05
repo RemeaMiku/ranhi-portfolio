@@ -46,7 +46,7 @@ console.log("PASS: SP01 and finished song 01 artwork, responsive assets, exact t
 const home = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const archive = fs.readFileSync(path.join(root, "works/index.html"), "utf8");
 const latest = [...home.matchAll(/class="work-card[^\"]*" href="works\/#([^\"]+)"/g)].map(match => match[1]);
-assert.deepEqual(latest, ["senbonzakura", "rain-and-hydrangeas", "winter-midnight", "moonlight-and-osmanthus"]);
+assert.deepEqual(latest, ["decorator", "nikki-birthday", "senbonzakura", "rain-and-hydrangeas"]);
 // SP01 can appear inside the anniversary book cover, but not in the latest works grid.
 const latestSection = home.split('<section class="section selected">')[1].split("</section>")[0];
 assert.ok(!latestSection.includes("meeting-you-is-the-greatest-gift"));

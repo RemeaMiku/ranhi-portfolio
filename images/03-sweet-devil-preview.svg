@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="960" viewBox="0 0 960 960">
+  <defs>
+    <radialGradient id="sleeve" cx=".56" cy=".38" r=".79">
+      <stop stop-color="#702451"/><stop offset=".55" stop-color="#32142e"/><stop offset="1" stop-color="#100e1c"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1=".2" y1="0" x2=".75" y2="1">
+      <stop stop-color="#62354f"/><stop offset=".18" stop-color="#ffcce3"/><stop offset=".35" stop-color="#ff62a7"/>
+      <stop offset=".49" stop-color="#8b1e5f"/><stop offset=".506" stop-color="#40183e"/><stop offset=".66" stop-color="#c9539f"/><stop offset=".83" stop-color="#ffb8d6"/><stop offset="1" stop-color="#91447c"/>
+    </linearGradient>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffb1d9" opacity=".25"/></pattern>
+    <path id="heart" d="M474 587C423 535 267 455 263 343c-2-48 21-85 63-99-20-24-22-63-11-93 12 42 36 66 71 81 39 5 72 27 94 58 28-35 60-53 96-58 40-20 60-52 65-90 20 36 19 73 5 103 43 20 65 55 59 108-12 99-143 184-231 234Z"/>
+    <path id="spark" d="M0-22Q2-2 19 0 2 2 0 22-2 2-19 0-2-2 0-22Z"/>
+  </defs>
+  <rect width="960" height="960" fill="url(#sleeve)"/><rect width="960" height="960" fill="url(#dots)"/>
+  <g transform="rotate(-15 480 382)" fill="none" stroke="#ff94c7">
+    <ellipse cx="480" cy="382" rx="392" ry="136" stroke-opacity=".3"/>
+    <ellipse cx="480" cy="382" rx="406" ry="147" stroke-opacity=".22" stroke-dasharray="2 9"/>
+  </g>
+  <g transform="rotate(-9 480 370)">
+    <path d="M468 544c28 43 104 64 159 37 63-30 83-124 140-121 43 3 53 38 24 53" fill="none" stroke="#fd87ba" stroke-width="6"/>
+    <path d="m774 518 25-26 12 21Z" fill="#fd87ba"/>
+    <use href="#heart" transform="translate(0 9)" fill="#380d32" stroke="#b14587" stroke-width="2"/>
+    <use href="#heart" fill="url(#chrome)" stroke="#ffbadc" stroke-width="3"/>
+    <path d="M291 349c-1-38 19-68 45-79m-41 103 4 13" fill="none" stroke="#fff0f6" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g fill="#ffe3ef"><use href="#spark" transform="translate(676 239) scale(1.3)"/><use href="#spark" transform="translate(277 462) scale(.7)"/><use href="#spark" transform="translate(774 344) scale(.46)"/></g>
+  <g fill="#ffe4ef">
+    <text x="97" y="703" font-family="Georgia, serif" font-style="italic" font-size="131" transform="rotate(-8 97 703)">Sweet</text>
+    <text x="111" y="838" textLength="737" lengthAdjust="spacingAndGlyphs" font-family="Arial, sans-serif" font-weight="900" font-style="italic" font-size="170">DEVIL</text>
+  </g>
+  <g fill="#ffb7d6" font-family="Arial, sans-serif" font-size="19" letter-spacing="4">
+    <text x="58" y="79">M&amp;R 10TH</text><text x="902" y="79" text-anchor="end">03</text>
+  </g>
+  <path d="M58 109h844M58 886h844" stroke="#ef97c0" opacity=".5"/>
+</svg>

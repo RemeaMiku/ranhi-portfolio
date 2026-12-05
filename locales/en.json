@@ -1,5 +1,8 @@
 {
   "ui": {
+    "song03Preview": "Artwork preview",
+    "song03Costume": "Honey Whip",
+    "song03Alt": "Sweet Devil preview sleeve with a metallic pink heart, horns and a pointed tail.",
     "seriesBookOpen": "Open sketchbook",
     "seriesBookClose": "Close sketchbook",
     "seriesSpTitle": "Miku and me",
@@ -109,14 +112,18 @@
     "song01Note3": "In these unsettled times, I value all the more the simple freedom to listen to music, draw, and get to know one another in peace. I sincerely hope that young people in Japan and around the world can find more ways to connect and fewer barriers between them; that they have the courage to protect their homes and peace in the face of oppression and violence; and that they remain curious and open to new things.",
     "songCreditMusic": "Music / P",
     "songCreditDesign": "Costume design",
+    "song01Costume": "Ichi-no-Sakura Blossom",
+    "song02Costume": "Orange Blossom",
     "songOriginalLink": "Listen to the original",
     "songDesignLink": "Official costume details",
-    "song01Credit": "Creative collaboration: あさひクロイ contributed to part of the creative process for this illustration. My sincere thanks for the thoughtful guidance.",
+    "asahiCollaborationCredit": "Creative collaboration: あさひクロイ contributed to part of the creative process for this illustration. My sincere thanks for the thoughtful guidance.",
     "imageViewerTitle": "Full-size image",
     "imageViewerClose": "Close",
-    "song02Status": "Next illustration",
-    "song02PreviewNote": "The next song in the series is DECORATOR. Illustration coming soon.",
-    "song02Alt": "DECORATOR — Miku’s teal silhouette with outstretched arms against a midnight-blue background"
+    "song02Alt": "Miku opens her arms beneath the stars, her Orange Blossom ribbons curling through the confetti.",
+    "song02NotesTitle": "Drawing Orange Blossom again",
+    "song02Note1": "My first figure was Miku in her Orange Blossom outfit from Project DIVA. It’s still the most expensive one I own. My mum bought it for me after I did well on an exam. I remember turning it around in my hands, looking at the ruffles on the skirt and following every twist in the ribbons.",
+    "song02Note2": "Five years ago, when I was just learning to draw on a tablet, I set that figure in front of me and drew it. This is the first time I’ve drawn her in that outfit since. Put the two pictures side by side and you can see where those five years of practice went.",
+    "song02Note3": "kz (livetune) is one of my favourite producers. At university, whenever my club friends and I went out for karaoke, I’d put DECORATOR in the queue almost every time. I love the idea that even a quiet voice can reach someone who needs to hear it. Sometimes I wonder whether my drawings stand out. Then I imagine someone far away stopping to look at one, maybe even finding something in it they love. That thought keeps me drawing."
   },
   "types": {
     "GUMI / Illustration": "GUMI / Illustration",
@@ -124,7 +131,8 @@
     "Hatsune Miku / Illustration": "Hatsune Miku / Illustration",
     "Hikari / Illustration": "Hikari / Illustration",
     "Virtual Singers / Illustration": "Virtual Singers / Illustration",
-    "Anime / Illustration": "Anime / Illustration"
+    "Anime / Illustration": "Anime / Illustration",
+    "Nikki / Illustration": "Nikki / Illustration"
   },
   "artworkTitles": {
     "rain-and-hydrangeas": "Rain and Hydrangeas",
@@ -143,7 +151,9 @@
     "first-step": "The First Step",
     "miku-and-teto": "MIKU & TETO",
     "senbonzakura": "Senbonzakura",
-    "meeting-you-is-the-greatest-gift": "Meeting You Is the Greatest Gift"
+    "meeting-you-is-the-greatest-gift": "Meeting You Is the Greatest Gift",
+    "nikki-birthday": "Nikki’s Birthday and the Second Anniversary of Infinity Nikki",
+    "decorator": "DECORATOR"
   },
   "artworkNotes": {
     "rain-and-hydrangeas": "My June entry for the “GUMI 2027年公式カレンダーイラストコンテスト” hosted on charaforio. GUMI bends down to look at the hydrangeas, reaching out with her left hand while holding an umbrella in her right. The rain has only just stopped, and sunlight streams in from the upper-right corner of the sky, capturing a quiet moment after the rain.",
@@ -162,6 +172,8 @@
     "first-step": "Roxy from Mushoku Tensei looks toward the morning sun after saying goodbye to the young Rudeus and his family. She helped him take his first step outside the house. I wanted to capture her reluctance to leave the family, alongside her hopes for how both she and Rudeus would grow.",
     "miku-and-teto": "Drawn for a university club event. Miku, in her NT outfit, and Teto, in her SV outfit, press their cheeks together and make heart signs with their hands. I wanted their gestures and interaction to show the closeness between the two virtual singers.",
     "senbonzakura": "About ten years ago, I happened across a Project DIVA video of Senbonzakura on a music platform. At first, I was simply drawn to the character on screen and wanted to know who she was. That curiosity led me to Hatsune Miku. Looking back, that chance encounter was the beginning of these ten years.\n\nOn September 17, 2026, Senbonzakura marked fifteen years since its original upload to Niconico. The familiar melody still moves me. Its interweaving of old and new imagery also brings to mind the way tradition and modernity coexist in Japan, and the everyday lives of ordinary people through changing times.\n\nIn these unsettled times, I value all the more the simple freedom to listen to music, draw, and get to know one another in peace. I sincerely hope that young people in Japan and around the world can find more ways to connect and fewer barriers between them; that they have the courage to protect their homes and peace in the face of oppression and violence; and that they remain curious and open to new things.",
-    "meeting-you-is-the-greatest-gift": "Back in my hometown, I didn't have my usual drawing setup, so this birthday illustration came a little late. I finished it in a loose, sketch-like style as a gift to myself for my 24th birthday, and as part of this project marking ten years since I discovered Hatsune Miku.\n\nThis is a recreation of a work that あさひクロイ created eleven years ago. Through it, I wanted to revisit the moment I encountered Miku around ten years ago. Meeting you was the greatest gift of all."
+    "meeting-you-is-the-greatest-gift": "Back in my hometown, I didn't have my usual drawing setup, so this birthday illustration came a little late. I finished it in a loose, sketch-like style as a gift to myself for my 24th birthday, and as part of this project marking ten years since I discovered Hatsune Miku.\n\nThis is a recreation of a work that あさひクロイ created eleven years ago. Through it, I wanted to revisit the moment I encountered Miku around ten years ago. Meeting you was the greatest gift of all.",
+    "nikki-birthday": "I’ve wanted to draw Nikki for ages. Somehow I kept putting it off until her birthday finally got me to pick up my pen. I drew her in her Cicia Art Academy uniform, leaning on a railing along a street in Cicia. A breeze lifts her pink hair and carries a few petals past, while the little bird beside her stays put. I wanted it to feel like a photo you’d keep, for her birthday and for two years of Infinity Nikki. Happy birthday, Nikki!",
+    "decorator": "My first figure was Miku in her Orange Blossom outfit from Project DIVA. It’s still the most expensive one I own. My mum bought it for me after I did well on an exam. I remember turning it around in my hands, looking at the ruffles on the skirt and following every twist in the ribbons.\n\nFive years ago, when I was just learning to draw on a tablet, I set that figure in front of me and drew it. This is the first time I’ve drawn her in that outfit since. Put the two pictures side by side and you can see where those five years of practice went.\n\nkz (livetune) is one of my favourite producers. At university, whenever my club friends and I went out for karaoke, I’d put DECORATOR in the queue almost every time. I love the idea that even a quiet voice can reach someone who needs to hear it. Sometimes I wonder whether my drawings stand out. Then I imagine someone far away stopping to look at one, maybe even finding something in it they love. That thought keeps me drawing."
   }
 }

@@ -516,7 +516,7 @@
 }
 /* Senbonzakura's printed margin echoes the artwork without tinting the image. */
 .series-sheet .senbonzakura {
-  --sakura-ink: color-mix(in srgb, #bd718a 72%, var(--ink));
+  --song-ink: color-mix(in srgb, #bd718a 72%, var(--ink));
   position: relative;
   isolation: isolate;
   padding: clamp(20px, 2.5vw, 36px);
@@ -542,28 +542,26 @@
 @media (prefers-reduced-motion: reduce) {
   .senbonzakura :is(.sakura-blossom, .sakura-petal, .sakura-pinwheel) { animation: none; }
 }
-.senbonzakura .series-album-copy { overflow: visible; }
-/* Soft solid numerals avoid a thin stroke while keeping the oversized layered layout. */
-.song-edition-heading { position: relative; isolation: isolate; margin: 36px 0 28px; padding: 26px 0 12px; }
-.series-sheet .senbonzakura .series-album-number {
-  position: absolute; z-index: -1; top: -72px; right: -54px;
+/* The three jackets share a catalogue layout; each sleeve supplies its own ink. */
+.series-album .series-album-copy { overflow: visible; }
+.song-edition-heading { position: relative; isolation: isolate; margin: 36px 0 28px; padding: 24px 0 8px; }
+.series-sheet .song-edition-heading .series-album-number {
+  position: absolute; z-index: -1; top: -.32em; right: -.14em;
   margin: 0; padding: 0; border: 0;
-  font-size: clamp(150px, 17vw, 220px); font-weight: 900; line-height: 1;
-  letter-spacing: -.08em; color: color-mix(in srgb, var(--sakura-ink) 29%, transparent);
+  font-size: clamp(132px, 15vw, 200px); font-weight: 900; line-height: 1;
+  letter-spacing: -.07em; color: color-mix(in srgb, var(--song-ink) 24%, transparent);
   pointer-events: none;
 }
-.series-sheet .senbonzakura .song-edition-heading h4 {
-  position: relative; margin: 0; font-size: clamp(36px, 4.5vw, 64px);
-  font-family: var(--artwork-serif);
-  font-weight: 600; line-height: 1.4; letter-spacing: .06em;
-  text-shadow: 0 2px 16px var(--paper);
+.series-sheet .song-edition-heading h4 {
+  position: relative; margin: 0; font-size: clamp(32px, 3.7vw, 52px);
+  line-height: 1.2; letter-spacing: -.025em; text-shadow: 0 2px 16px var(--paper);
 }
-.song-edition-heading::before { content: ""; display: block; width: 44px; height: 3px; margin-bottom: 22px; background: var(--sakura-ink); }
-.series-sheet .senbonzakura .song-edition-heading h4:lang(en) { letter-spacing: -.025em; }
+.song-edition-heading::before {
+  content: ""; display: block; width: 48px; height: 3px; margin-bottom: 18px; background: var(--song-ink);
+}
 @media (max-width: 760px) {
-  .song-edition-heading { margin: 44px 0 24px; padding-top: 16px; }
-  .series-sheet .senbonzakura .series-album-number { top: -38px; right: -27px; font-size: 144px; }
-  .series-sheet .senbonzakura .song-edition-heading h4 { font-size: 38px; }
+  .song-edition-heading { margin: 40px 0 24px; padding-top: 16px; }
+  .series-sheet .song-edition-heading .series-album-number { font-size: 124px; }
 }
 .senbonzakura .record-disc > span { background: #d9a4af; color: #593740; }
 .song-credits { margin: 8px 0 0; }
@@ -573,7 +571,7 @@
 .song-costume { display: block; color: var(--muted); font-size: 13px; }
 .song-source-links { display: flex; flex-wrap: wrap; gap: 12px 22px; margin-top: 24px; }
 .song-source-links a {
-  --link-accent: var(--sakura-ink, currentColor);
+  --link-accent: var(--song-ink, currentColor);
   position: relative; padding: 6px 0;
   border-bottom: 1px solid transparent; font-size: 14px;
   transition: color 220ms ease;
@@ -602,9 +600,9 @@
 @media (max-width: 760px) {
   .song-liner-notes { grid-template-columns: 1fr; gap: 8px; margin-top: 28px; padding-top: 24px; }
 }
-.senbonzakura .series-art-date {
+.series-album .series-art-date {
   margin: 32px 0 0; padding: 4px 0 4px 14px;
-  border-left: 2px solid var(--sakura-ink);
+  border-left: 2px solid var(--song-ink);
   color: var(--muted); font-size: 13px; letter-spacing: .16em;
   font-variant-numeric: tabular-nums;
 }
@@ -712,27 +710,14 @@
 .series-sheet > .series-album:nth-of-type(even) > .series-album-copy { grid-column: 1; grid-row: 1; }
 .series-sheet > .series-album:nth-of-type(even) .record-disc { left: 0; right: auto; }
 .series-sheet .decorator {
-  --decorator-ink: color-mix(in srgb, #67c8cf 70%, var(--ink));
+  --song-ink: color-mix(in srgb, #67c8cf 70%, var(--ink));
   position: relative; isolation: isolate; margin-top: 88px;
   padding: clamp(20px, 2.5vw, 36px);
   border: 1px solid color-mix(in srgb, #76cacf 35%, var(--line));
   background: radial-gradient(ellipse at 0 100%, color-mix(in srgb, #ea91b3 9%, transparent), transparent 60%), linear-gradient(125deg, color-mix(in srgb, #7cced0 8%, var(--paper)), var(--paper));
 }
-.decorator .series-album-copy { overflow: visible; }
-.decorator .song-edition-heading { margin: 40px 0 30px; }
-.decorator .song-edition-heading::before { width: 72px; background: linear-gradient(90deg, #71ccd2 0 33%, #eca0ba 33% 66%, #e8c573 66%); }
-.series-sheet .decorator .series-album-number {
-  position: absolute; z-index: -1; left: -60px; top: -84px;
-  margin: 0; padding: 0; border: 0; font-size: clamp(160px, 17vw, 220px);
-  font-weight: 900; line-height: 1; letter-spacing: -.08em;
-  color: color-mix(in srgb, var(--decorator-ink) 24%, transparent);
-}
-.series-sheet .decorator .song-edition-heading h4 { position: relative; margin: 0; font-size: clamp(28px, 3.2vw, 44px); letter-spacing: -.055em; line-height: 1.3; overflow-wrap: normal; }
-.decorator-status { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; font-size: 14px; color: var(--decorator-ink); }
-.decorator-status-dot { width: 7px; height: 7px; background: currentColor; transform: rotate(45deg); }
-.decorator .series-album-note { max-width: 24em; font-size: 16px; }
 .decorator-rhythm { display: flex; align-items: center; gap: 6px; height: 32px; margin-top: 36px; opacity: .55; }
-.decorator-rhythm i { display: block; width: 3px; height: 14px; background: var(--decorator-ink); animation: decorator-beat 1.8s ease-in-out infinite paused; }
+.decorator-rhythm i { display: block; width: 3px; height: 14px; background: var(--song-ink); animation: decorator-beat 1.8s ease-in-out infinite paused; }
 .decorator-rhythm i:nth-child(3n) { height: 26px; background: #dd92b1; animation-delay: -.5s; }
 .decorator-rhythm i:nth-child(2n) { height: 20px; animation-delay: -1.1s; }
 .decorator-confetti { position: absolute; inset: 0; overflow: hidden; z-index: -1; pointer-events: none; opacity: .3; }
@@ -749,13 +734,27 @@
   .series-sheet > .series-album:nth-of-type(even) > .record-sleeve { grid-column: 1; grid-row: 1; }
   .series-sheet > .series-album:nth-of-type(even) > .series-album-copy { grid-column: 1; grid-row: 2; }
   .series-sheet .decorator { margin-top: 56px; }
-  .decorator .song-edition-heading { margin-top: 54px; }
-  .series-sheet .decorator .series-album-number { left: -28px; top: -50px; font-size: 148px; }
-  .series-sheet .decorator .song-edition-heading h4 { font-size: clamp(26px, 7.4vw, 38px); }
 }
 @media (prefers-reduced-motion: reduce) {
   .decorator :is(.decorator-confetti i, .decorator-rhythm i) { animation: none; }
 }
 
-.decorator .song-credits { margin-top: 24px; }
-.decorator .song-source-links a { --link-accent: var(--decorator-ink); }
+
+.series-sheet .sweet-devil {
+  --song-ink: #ffaad2;
+  position: relative;
+  isolation: isolate;
+  margin-top: clamp(48px, 7vw, 88px);
+  padding: clamp(20px, 2.5vw, 36px);
+  border: 1px solid #75435e;
+  background: radial-gradient(ellipse at 100% 0%, #462039, transparent 65%), #1b1422;
+}
+.sweet-devil-status::before {
+  content: ""; display: inline-block; width: .48em; height: .48em; color: var(--song-ink); margin-inline-end: .7em;
+  background: currentColor; transform: rotate(45deg);
+}
+.sweet-devil .record-disc > span { background: var(--song-ink); color: #441831; }
+@media (prefers-reduced-motion: no-preference) {
+  .sweet-devil:is(:hover, :focus-within) .sweet-devil-status::before { animation: devil-pulse 1.2s ease-in-out infinite; }
+  @keyframes devil-pulse { 50% { transform: rotate(45deg) scale(1.28); box-shadow: 0 0 8px var(--song-ink); } }
+}
