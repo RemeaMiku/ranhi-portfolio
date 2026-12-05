@@ -135,9 +135,10 @@
       element.lang = original ? element.dataset.originalTitleLang : localized ? language : "en";
     });
     document.querySelectorAll(".work-card").forEach((card) => {
+      if (card.querySelector("img").getAttribute("aria-hidden") === "true") return;
       card.querySelector("img").alt = card.querySelector("h3").textContent + " — " + card.querySelector("p").textContent;
     });
-    document.querySelectorAll(".detail").forEach((article) => {
+    document.querySelectorAll(".detail, .archive-card").forEach((article) => {
       const notes = article.querySelector(".notes p");
       const localized = dictionary.artworkNotes?.[article.id];
       const fallback = english.artworkNotes?.[article.id];
@@ -146,7 +147,7 @@
         notes.lang = localized ? language : "en";
       }
       const title = article.querySelector("h2").textContent;
-      const image = article.querySelector(".detail-image > img");
+      const image = article.querySelector(".detail-image > img, .archive-mat > img");
       const toggle = article.querySelector(".expression-switch");
       if (toggle) {
         toggle.dataset.altA = title + " — " + translate("expression") + " A";
@@ -156,7 +157,8 @@
         image.alt = image.getAttribute("src") === toggle.dataset.imageB
           ? toggle.dataset.altB : toggle.dataset.altA;
       } else {
-        image.alt = title + " — " + article.querySelector(".type").textContent;
+        const type = article.querySelector(".type");
+        image.alt = type ? title + " — " + type.textContent : title;
       }
     });
     const select = document.querySelector("[data-language-select]");

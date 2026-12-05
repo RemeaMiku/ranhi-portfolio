@@ -571,18 +571,18 @@ button:focus-visible {
   .work-card:hover img {
     transform: none;
   }
-  .home-page .work-card:hover {
+  :is(.home-page, .works-gallery) .work-card:hover {
     transform: none;
   }
-  .home-page .work-card .thumb img {
+  :is(.home-page, .works-gallery) .work-card .thumb img {
     transform: scale(1);
     transform-origin: center;
     transition:
       transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1),
       filter 0.4s ease;
   }
-  .home-page .work-card:hover .thumb img,
-  .home-page .work-card:focus-visible .thumb img {
+  :is(.home-page, .works-gallery) .work-card:hover .thumb img,
+  :is(.home-page, .works-gallery) .work-card:focus-visible .thumb img {
     transform: scale(1.045);
     filter: saturate(1.04);
   }

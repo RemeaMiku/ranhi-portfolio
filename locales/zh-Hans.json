@@ -1,5 +1,14 @@
 {
   "ui": {
+    "historyTitle": "早期画集",
+    "historyOpen": "翻开早期画集",
+    "historyBack": "返回作品页",
+    "historyLineOne": "哪有什么黑历史。",
+    "historyLineTwo": "一笔一画，才有了今天的我。",
+    "historyOrange": "初音未来 · 橙花公主",
+    "historyGraduation": "毕业典礼",
+    "historyJapan": "欢迎来到日本",
+    "historyAnniversary": "初音未来十四周年贺图",
     "song03Preview": "插画预告",
     "song03Costume": "甜蜜鞭笞",
     "song03Alt": "《Sweet Devil》预告封面，粉色金属爱心长着恶魔角和尖尾巴。",
@@ -69,7 +78,7 @@
     "homeContactTitle": "合作与联系",
     "getInTouch": "联系作者",
     "illustration": "插画",
-    "worksLead": "这里收录了一些插画作品和创作说明。部分作品附有表情差分，可以用开关切换 A/B 查看。",
+    "worksLead": "点开插图，查看大图和创作手记。",
     "alternateExpression": "表情 B",
     "variantError": "这张表情差分暂时无法加载，请重试。",
     "expressions": "表情切换",

@@ -1,0 +1,80 @@
+.archive-entry {
+  display: flex;
+  justify-content: flex-end;
+  padding: 32px 0 46px;
+  scroll-margin-top: 100px;
+}
+.archive-bookmark, .archive-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  font-size: 14px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.archive-bookmark {
+  padding: 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--surface, var(--paper));
+}
+.bookmark-shape {
+  width: 10px;
+  height: 15px;
+  background: var(--accent, var(--ink));
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%);
+}
+.archive-bookmark:hover, .archive-back:hover { color: var(--accent); }
+.archive-bookmark:focus-visible, .archive-back:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+.archive-heading { padding: clamp(30px, 5vw, 72px) 0 clamp(32px, 5vw, 66px); }
+.archive-back { color: var(--muted); }
+.archive-heading h1 {
+  margin: clamp(24px, 4vw, 52px) 0 0;
+  font-family: var(--artwork-serif);
+  font-weight: 600;
+  line-height: 1.25;
+  font-size: clamp(32px, 5vw, 74px);
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+.archive-heading h1 span { display: block; }
+.archive-heading h1 span + span {
+  color: var(--muted);
+  font-size: .62em;
+  margin-top: .55em;
+  letter-spacing: 0;
+}
+.archive-gallery { padding-bottom: clamp(44px, 7vw, 96px); }
+.archive-spread {
+  display: flex;
+  gap: clamp(16px, 2.6vw, 42px);
+  padding-top: clamp(20px, 2.5vw, 34px);
+  border-top: 1px solid var(--line);
+  margin-bottom: clamp(32px, 5vw, 72px);
+}
+.archive-card { flex: var(--aspect) 1 0%; min-width: 0; }
+.archive-mat {
+  position: relative;
+  aspect-ratio: var(--aspect);
+  background: var(--image-surface, var(--paper));
+}
+.archive-mat > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.archive-card h2 {
+  font: 600 clamp(17px, 1.65vw, 26px)/1.45 var(--artwork-serif);
+  margin: 13px 0 0;
+  letter-spacing: .01em;
+}
+.archive-card .variant { justify-content: flex-start; gap: 14px; border: 0; }
+@media (max-width: 640px) {
+  .archive-spread { display: grid; gap: 32px; }
+  .archive-spread:last-child { margin-bottom: 0; }
+}

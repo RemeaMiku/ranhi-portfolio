@@ -1,5 +1,14 @@
 {
   "ui": {
+    "historyTitle": "これまでの作品",
+    "historyOpen": "昔の画集を開く",
+    "historyBack": "作品一覧に戻る",
+    "historyLineOne": "黒歴史なんてない。",
+    "historyLineTwo": "あの日から重ねた一筆一筆が、今の私をつくっている。",
+    "historyOrange": "初音ミク・オレンジブロッサム",
+    "historyGraduation": "卒業式",
+    "historyJapan": "ようこそ日本へ",
+    "historyAnniversary": "初音ミク14周年記念イラスト",
     "song03Preview": "イラスト予告",
     "song03Costume": "ハニーウィップ",
     "song03Alt": "『Sweet Devil』の予告ジャケット。ピンクのメタリックなハートに小悪魔の角としっぽ。",
@@ -69,7 +78,7 @@
     "homeContactTitle": "制作のご相談・\nお問い合わせ",
     "getInTouch": "連絡先を見る",
     "illustration": "イラスト",
-    "worksLead": "イラストと制作時のコメントをまとめました。表情差分のある作品は、スイッチでA/Bを切り替えられます。",
+    "worksLead": "イラストを選ぶと、大きな画像と制作時のコメントを読めます。",
     "alternateExpression": "表情 B",
     "variantError": "表情差分を読み込めませんでした。もう一度お試しください。",
     "expressions": "表情差分",

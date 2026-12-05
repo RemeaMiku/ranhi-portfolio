@@ -1,5 +1,14 @@
 {
   "ui": {
+    "historyTitle": "Earlier works",
+    "historyOpen": "Open the sketchbook",
+    "historyBack": "Back to works",
+    "historyLineOne": "I treasure these old drawings.",
+    "historyLineTwo": "Every line helped me become the artist I am today.",
+    "historyOrange": "Orange Blossom Miku",
+    "historyGraduation": "Graduation",
+    "historyJapan": "Welcome to Japan",
+    "historyAnniversary": "Miku’s 14th Anniversary",
     "song03Preview": "Artwork preview",
     "song03Costume": "Honey Whip",
     "song03Alt": "Sweet Devil preview sleeve with a metallic pink heart, horns and a pointed tail.",
@@ -69,7 +78,7 @@
     "homeContactTitle": "GET IN\nTOUCH",
     "getInTouch": "CONTACT DETAILS",
     "illustration": "ILLUSTRATION",
-    "worksLead": "Illustrations and the ideas behind them. Where available, use the expression switch to move between versions A and B.",
+    "worksLead": "Select an illustration to see it in detail and read the artist’s notes.",
     "alternateExpression": "Expression B",
     "variantError": "This expression could not be loaded. Please try again.",
     "expressions": "EXPRESSIONS",
