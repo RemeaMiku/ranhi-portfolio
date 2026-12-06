@@ -16,12 +16,9 @@
 html { background: var(--paper); }
 body, body.anniversary-page {
   isolation: isolate;
-  background:
-    radial-gradient(ellipse at 16% 20%, #214a6438, transparent 58%),
-    radial-gradient(ellipse at 85% 65%, #55466e30, transparent 55%),
-    var(--paper);
-  background-attachment: fixed;
+  background: var(--paper);
 }
+/* Vector star cores stay sharp at high pixel densities. */
 .night-sky {
   position: fixed;
   inset: 0;
@@ -29,62 +26,46 @@ body, body.anniversary-page {
   overflow: hidden;
   pointer-events: none;
   background:
-    radial-gradient(ellipse at 30% 36%, #3d7c8520, transparent 45%),
-    radial-gradient(ellipse at 78% 68%, #6262a524, transparent 48%),
-    linear-gradient(125deg, transparent 22%, #7fa1bf08 44%, transparent 64%);
+    url("images/night-sky-stars.svg") 50% 44% / cover no-repeat,
+    linear-gradient(145deg, transparent 32%, #29496933 47%, #32466d42 52%, transparent 67%),
+    radial-gradient(ellipse at 90% 6%, #223753, transparent 64%),
+    linear-gradient(155deg, #060c18, #0b1a31 60%, #191a33);
 }
-.sky-star {
-  position: absolute;
-  left: var(--x);
-  top: var(--y);
-  width: var(--size);
-  height: var(--size);
-  border-radius: 0;
-  background: #e0f4ff;
-  opacity: var(--brightness);
-  animation: star-breathe var(--duration) ease-in-out var(--delay) infinite;
+@media (orientation: portrait) {
+  .night-sky { background-position: 65% center, center, center, center; }
 }
-.sky-star--bright {
-  background: #fff;
-}
-.sky-star--bright::before, .sky-star--bright::after {
+/* The cover has its own opaque artwork, so it carries the same meteor layer. */
+:is(.night-sky, .home-page .hero-shade)::before,
+:is(.night-sky, .home-page .hero-shade)::after {
   content: "";
   position: absolute;
-  inset: -3px 0;
-  background: #c2e8f559;
-  z-index: -1;
-}
-.sky-star--bright::after { inset: 0 -3px; }
-@keyframes star-breathe {
-  0%, 100% { opacity: var(--brightness); }
-  50% { opacity: .4; }
-}
-/* A short pass followed by a long quiet interval. */
-.sky-meteor {
-  position: absolute;
-  top: 8%;
-  left: 58%;
-  width: 150px;
-  height: 1px;
+  pointer-events: none;
+  left: 88%;
+  top: clamp(84px, 14vh, 140px);
+  width: clamp(72px, 11vw, 160px);
+  height: 4px;
+  transform-origin: left center;
   opacity: 0;
-  background: linear-gradient(90deg, transparent, #b8eaff 85%, #fff);
-  transform: rotate(138deg);
-  animation: meteor-pass 27s linear 7s infinite;
+  background:
+    radial-gradient(circle at 2px 50%, #fff 0 1px, #d7faff 1.4px, transparent 2.1px),
+    linear-gradient(90deg, #e1faff, #97ccf5 21%, #739ceb66 55%, transparent) left center / 100% 1.5px no-repeat;
+  filter: drop-shadow(0 0 2px #b0dfff99);
+  --track: clamp(180px, 34vw, 490px);
+  animation: meteor-pass 12s linear .8s infinite;
 }
-.sky-meteor:last-child {
-  top: 38%;
-  left: 92%;
-  width: 110px;
-  animation-duration: 41s;
-  animation-delay: 19s;
+:is(.night-sky, .home-page .hero-shade)::after {
+  left: 60%;
+  top: clamp(90px, 18vh, 195px);
+  width: clamp(54px, 8vw, 112px);
+  --track: clamp(136px, 25vw, 350px);
+  animation-delay: 6.8s;
 }
 @keyframes meteor-pass {
-  0% { opacity: 0; transform: translate(0, 0) rotate(138deg); }
-  1% { opacity: .65; }
-  4% { opacity: 0; transform: translate(-340px, 306px) rotate(138deg); }
-  100% { opacity: 0; transform: translate(-340px, 306px) rotate(138deg); }
+  0% { opacity: 0; transform: rotate(-24deg) translateX(0); }
+  2% { opacity: .96; }
+  8% { opacity: .85; }
+  12%, 100% { opacity: 0; transform: rotate(-24deg) translateX(calc(-1 * var(--track))); }
 }
-.night-sky.is-paused * { animation-play-state: paused; }
 
 /* Glass, cool edges and points of light replace broad neon halos. */
 .site-header, .site-header--overlay.is-scrolled {
@@ -567,12 +548,10 @@ body, body.anniversary-page {
   .detail-image::after { inset: -6px; }
   .constellation-viewport { margin-inline: -4px; }
   .page-intro::before { width: 62%; opacity: .4; }
-  .sky-star:nth-child(n + 61) { display: none; }
-  .sky-meteor { width: 85px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .sky-star { animation: none; }
-  .sky-meteor { display: none; }
+  :is(.night-sky, .home-page .hero-shade)::before,
+  :is(.night-sky, .home-page .hero-shade)::after { animation: none; }
   :is(.text-link, .social-card, .contact-email, .anniversary-promo)::after { transition: none; }
   .navlinks > a::before, .series-path::after, .text-link,
   .anniversary-music-toggle, .series-sheet .series-book-close,
