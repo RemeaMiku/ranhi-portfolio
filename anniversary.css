@@ -758,3 +758,82 @@
   .sweet-devil:is(:hover, :focus-within) .sweet-devil-status::before { animation: devil-pulse 1.2s ease-in-out infinite; }
   @keyframes devil-pulse { 50% { transform: rotate(45deg) scale(1.28); box-shadow: 0 0 8px var(--song-ink); } }
 }
+
+/* Senbonzakura: a printed title slip, a red seal and the edge of a bound page. */
+.series-sheet .senbonzakura {
+  --song-ink: #e3abac;
+  border-block: 3px double #a48170;
+  background: repeating-linear-gradient(95deg, transparent 0 5px, #d5b39806 6px 7px),
+    linear-gradient(118deg, #32262b, #24202a 65%, #302328);
+}
+.senbonzakura .song-edition-heading { display: flex; align-items: flex-end; gap: 14px; margin: 0 0 22px; padding: 0; }
+.senbonzakura .song-edition-heading::before { content: none; }
+.series-sheet .senbonzakura .song-edition-heading h4 {
+  order: -1; padding: .3em .38em; border: 3px double #8c7164;
+  background: #eadac1; color: #362731; text-shadow: none;
+  font-size: clamp(28px, 3.2vw, 46px); line-height: 1.12;
+}
+.senbonzakura .song-edition-heading h4:is(:lang(ja), :lang(zh)) {
+  writing-mode: vertical-rl; letter-spacing: .16em; padding-block: .2em;
+}
+.series-sheet .senbonzakura .series-album-number {
+  position: static; z-index: auto; order: 0; padding: 4px; margin: 0 0 2px;
+  font: 600 19px/1 Georgia, serif; letter-spacing: 0;
+  color: #ecaaa3; border: 2px solid #cc837a; transform: rotate(-5deg);
+}
+.senbonzakura + .song-liner-notes { border-top: 3px double #8a6d63; }
+.senbonzakura + .song-liner-notes h5 { font-family: var(--artwork-serif); color: #ead7c5; }
+
+/* DECORATOR: stage lights and ribbon colours picked up from Orange Blossom. */
+.series-sheet .decorator {
+  --song-ink: #96e8de;
+  background: linear-gradient(152deg, transparent 55%, #d8a8e819 55.2%, transparent 59%),
+    linear-gradient(122deg, #122b31, #192c45 65%, #36304c);
+  border-top: 4px solid #8ce1d6;
+}
+.decorator .series-album-copy { border-left: 0; padding-inline: 0; }
+.series-sheet .decorator .song-edition-heading h4 {
+  font-family: var(--catalogue-font); font-weight: 500; line-height: 1;
+  font-size: clamp(32px, 4.4vw, 64px); letter-spacing: -.035em; color: #dcfff6;
+}
+.decorator .song-edition-heading::before {
+  width: 5em; height: 8px; transform: skewX(-24deg);
+  background: linear-gradient(to right, #8bdfd4 0 50%, transparent 50% 55%, #efb1ce 55% 78%, transparent 78% 83%, #ffce85 83%);
+}
+.decorator .record-disc > span { background: #ffca82; }
+.decorator + .song-liner-notes { border-color: #526e77; }
+.decorator-studies { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; margin: 24px 0; }
+.decorator-studies figure { margin: 0; }
+.decorator-studies a { display: grid; place-items: center; aspect-ratio: 1; padding: 5px; background: #26353e; border-bottom: 2px solid #eab2c8; }
+.decorator-studies figure + figure a { border-color: #8de1d4; }
+.decorator-studies img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.decorator-studies figcaption { margin-top: 8px; color: var(--muted); font-size: 13px; line-height: 1.5; }
+
+/* Sweet Devil: echo the chrome heart and orbital lines on the preview sleeve. */
+.series-sheet .sweet-devil {
+  border: 1px solid #965677; border-radius: 3px 38px;
+  background: radial-gradient(ellipse at 18% 42%, #552141, transparent 53%),
+    repeating-radial-gradient(ellipse at 98% 100%, transparent 0 29px, #ee9dc119 30px 31px, transparent 32px 44px), #221323;
+}
+.sweet-devil .record-sleeve { padding: clamp(8px, 2vw, 26px); }
+.sweet-devil .record-disc { display: none; }
+.sweet-devil .series-album-art { outline: 1px solid #a06c89; outline-offset: 5px; }
+.series-sheet .sweet-devil .series-album-copy { border: 0; padding-inline-start: 0; }
+.sweet-devil .song-edition-heading { padding: 0; margin: 0 0 22px; }
+.sweet-devil .song-edition-heading::before { content: none; }
+.series-sheet .sweet-devil .song-edition-heading h4 {
+  font: italic 500 clamp(45px, 6.2vw, 90px)/.95 Georgia, serif;
+  letter-spacing: -.06em; color: #ffd8ee; text-shadow: 2px 3px #723658;
+}
+.sweet-devil h4 span { display: block; }
+.sweet-devil h4 span + span { margin-inline-start: .65em; }
+.series-sheet .sweet-devil .series-album-number {
+  position: static; display: block; margin: 0 0 12px;
+  color: #e3a8c8; font-size: 19px; letter-spacing: .12em; font-weight: 500;
+}
+@media (max-width: 760px) {
+  .series-sheet .senbonzakura .song-edition-heading h4 { writing-mode: horizontal-tb; }
+  .series-sheet .sweet-devil .series-album-copy { padding: 0 4px 10px; }
+  .sweet-devil h4 span { display: inline; }
+  .sweet-devil h4 span + span { margin-inline-start: 0; }
+}

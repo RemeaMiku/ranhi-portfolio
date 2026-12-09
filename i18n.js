@@ -252,6 +252,8 @@
     bind(".series-art-figure img", "sp01Alt", "", "alt");
     bind("#song01 img", "song01Alt", "", "alt");
     bind("#song02 img", "song02Alt", "", "alt");
+    bind(".decorator-studies figure:first-child img", "historyOrange", "", "alt");
+    bind(".decorator-studies figure:last-child img", "song02Alt", "", "alt");
     bind("#song03 img", "song03Alt", "", "alt");
     bind(".series-paths", "anniversarySeries", "", "aria-label");
     document.querySelectorAll(".type, .work-card > p").forEach((element) => {
