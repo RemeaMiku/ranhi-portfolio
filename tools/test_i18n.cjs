@@ -258,10 +258,17 @@ async function main() {
     if (page === "works") {
       const portfolioTitles = Object.keys(resources.en.artworkTitles).filter(id => id !== "meeting-you-is-the-greatest-gift");
       const detailTitles = [...html.matchAll(/<h2 data-artwork-title="([^"]+)"/g)].map(match => match[1]);
-      const galleryLinks = [...html.matchAll(/<a class="gallery-tile work-card" href="#([^"]+)">\s*<div class="thumb"><img[^>]+><\/div>\s*<h3 data-artwork-title="([^"]+)"/g)];
+      const galleryLinks = [...html.matchAll(/<a class="gallery-tile work-card" href="#([^"]+)">([\s\S]*?)<\/a>/g)];
       assert.deepEqual(detailTitles.slice().sort(), portfolioTitles.sort());
       assert.deepEqual(galleryLinks.map(match => match[1]), detailTitles);
-      assert.deepEqual(galleryLinks.map(match => match[2]), detailTitles);
+      const editions = [];
+      for (const [, id, card] of galleryLinks) {
+        assert.ok(card.includes('<div class="thumb"><img'), id);
+        assert.ok(card.includes('<h3 data-artwork-title="' + id + '"'), id);
+        if (card.includes('data-i18n="anniversaryCollection"')) editions.push(id);
+      }
+      const specialDetails = [...html.matchAll(/<article class="detail detail--anniversary" id="([^"]+)"/g)];
+      assert.deepEqual(editions, specialDetails.map(match => match[1]));
       assert.ok(!html.includes('<p lang="zh-CN">中秋明月 桂影婵娟</p>'));
       for (const id of ["miku-with-you", "magical-mirai", "hikari", "miku-and-teto"]) {
         assert.ok(html.includes('data-artwork-title="' + id + '" data-title-original'));

@@ -31,6 +31,45 @@
   overflow-wrap: anywhere;
 }
 .gallery-tile:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.gallery-edition {
+  --edition-foil: #b3e8df;
+  --edition-stock: #192f36;
+  container-type: inline-size;
+  padding: 0 3px 3px;
+  border: 1px solid color-mix(in srgb, var(--edition-foil) 65%, var(--edition-stock));
+  background: var(--edition-stock);
+}
+.gallery-edition--senbonzakura {
+  --edition-foil: #efd0bd;
+  --edition-stock: #342631;
+}
+.gallery-edition .thumb { outline: none; }
+.edition-band {
+  display: flex;
+  align-items: center;
+  gap: clamp(7px, 2cqi, 14px);
+  padding: 7px 9px 8px;
+  color: var(--edition-foil);
+  font-size: clamp(12px, 3cqi, 15px);
+  line-height: 1.35;
+  font-weight: 600;
+}
+.edition-monogram {
+  padding-right: .65em;
+  border-right: 1px solid currentColor;
+  font: italic 600 1.1em/1 Georgia, serif;
+}
+.edition-number {
+  margin-inline-start: auto;
+  padding: .16em .55em;
+  border-inline-start: 1px dashed currentColor;
+  font: 500 1.15em/1 var(--catalogue-font);
+  letter-spacing: .06em;
+}
+@container (max-width: 250px) {
+  .edition-monogram { display: none; }
+  .edition-band { padding-inline: 4px; }
+}
 .work-records > .detail:not(:target) { display: none; }
 html.work-detail-open { overflow: hidden; scrollbar-gutter: stable; }
 .work-dialog {
