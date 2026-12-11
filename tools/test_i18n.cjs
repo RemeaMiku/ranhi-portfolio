@@ -231,7 +231,7 @@ async function main() {
     assert.ok(html.includes('>THANK YOU</small>'));
     assert.ok(html.includes('html[data-i18n-state="loading"] body { visibility: hidden; }'));
     assert.ok(/<script src="(?:\.\.\/)?i18n\.js\?v=[^"]+"><\/script>/.test(html), "Locale boot must run before the body");
-    assert.equal((html.match(/data-last-updated datetime="2026-12-06"/g) || []).length, 1);
+    assert.equal((html.match(/data-last-updated datetime="2026-12-12"/g) || []).length, 1);
     for (const [, key] of html.matchAll(/data-i18n="([^"]+)"/g)) assert.ok(resources.en.ui[key], key);
     for (const [, key] of html.matchAll(/data-page-(?:title|description)="([^"]+)"/g)) assert.ok(resources.en.ui[key], key);
     for (const [, asset] of html.matchAll(/(?:src|href)="([^"#]+)"/g)) {
@@ -263,7 +263,11 @@ async function main() {
       assert.deepEqual(galleryLinks.map(match => match[1]), detailTitles);
       const editions = [];
       for (const [, id, card] of galleryLinks) {
-        assert.ok(card.includes('<div class="thumb"><img'), id);
+        if (card.includes('class="sensitive-cover"')) {
+          assert.ok(card.includes('data-i18n="sensitiveWarning"') && card.includes("/blurred.webp") && !/\/(preview|display)\.webp/.test(card), id);
+        } else {
+          assert.ok(card.includes('<div class="thumb"><img'), id);
+        }
         assert.ok(card.includes('<h3 data-artwork-title="' + id + '"'), id);
         if (card.includes('data-i18n="anniversaryCollection"')) editions.push(id);
       }
@@ -287,7 +291,7 @@ async function main() {
   const works = fs.readFileSync(path.join(root, "works/index.html"), "utf8");
   const homeIds = [...home.matchAll(/data-artwork-title="([^"]+)"/g)].map((match) => match[1]);
   const workIds = [...works.matchAll(/data-artwork-title="([^"]+)"/g)].map((match) => match[1]);
-  assert.deepEqual(workIds.slice(0, 2), ["decorator", "nikki-birthday"]);
+  assert.deepEqual(workIds.slice(0, 3), ["nanami-yumemi", "decorator", "nikki-birthday"]);
   assert.deepEqual(homeIds, workIds.slice(0, 4), "Home always shows the latest four works");
   assert.equal(resources.ja.artworkTitles["rain-and-hydrangeas"], "雨音と紫陽花");
   assert.ok(works.includes("2564 × 1520 px"));

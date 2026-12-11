@@ -1,5 +1,36 @@
 {
   "ui": {
+    "commissionLabel": "插畫委託",
+    "commissionWatermark": "浮水印署名：Ranhi",
+    "sensitiveWarning": "含暗示性畫面（NSFW）",
+    "sensitiveShow": "顯示作品",
+    "sensitiveHide": "收起作品",
+    "songVisualReferences": "人物動作部分參考了《歌姬計畫》裡這首歌原版 PV 的編舞。畫背景時，我參考了原曲的專輯圖。",
+    "processCompositionAdjusted": "構圖草稿（調整後）",
+    "processForegroundBackground": "前景與背景",
+    "processCompositionGuide": "旭醬老師的構圖示意",
+    "processDecoratorAdvice": "旭醬老師建議讓彩帶和雙馬尾從人物身邊向畫面四周展開，形成放射狀構圖。",
+    "processSketchReview": "旭醬老師的草稿批註",
+    "processShadowReview": "旭醬老師的二分批註",
+    "sketchReviewPose": "兩束馬尾可以一前一後，讓伸向觀者的手再大一些。老師也在圖上示範了另一種腿部姿態。",
+    "sketchReviewCostume": "服裝的上衣袖是振袖。背景上方可以畫櫻花樹枝，下方留白，讓飄落的花瓣穿過這塊空間。",
+    "shadowReviewForm": "先明確光從哪裡來。把頭想成球體，把頭髮看作搭在球體上的一塊有形狀的布，先概括整個頭部的受光面和背光面。",
+    "shadowReviewFinish": "讓全身的明暗服從同一光向，再深入頭髮的暗部、衣服的灰面和反光。用色可以大膽些，後面還能調整。",
+    "processTitle": "作畫過程",
+    "processCompare": "對照修改前",
+    "processComposition": "構圖草稿",
+    "processSketch": "詳細草稿",
+    "processSketchRevised": "詳細草稿（修改後）",
+    "processLine": "線稿",
+    "processFlat": "固有色",
+    "processShadow": "二分",
+    "processShadowRevised": "二分（修改後）",
+    "processRender": "細化",
+    "processBackground": "背景",
+    "processPolish": "潤色",
+    "processFinal": "最終成圖",
+    "processSketchChange": "手掌向畫面前方伸出，袖口和雙馬尾的輪廓也隨之調整。",
+    "processShadowChange": "修改後的帽簷、手套與衣袖有了更明確的投影，亮面和暗面的邊界更清楚。",
     "historyTitle": "早期畫集",
     "historyOpen": "翻開早期畫集",
     "historyBack": "返回作品頁",
@@ -137,6 +168,7 @@
     "song02Note3": "kz（livetune）一直是我最喜歡的 P 主之一。大學時跟社團朋友去唱歌，我幾乎每次都會點《DECORATOR》。我很喜歡歌裡的那個想法：再微小的聲音，也會有人聽見，剛好有人需要。有時覺得自己的畫並不起眼，但想到遠方也許有人會停下來，多看我的畫一眼，甚至喜歡上它，我就還想繼續畫下去。"
   },
   "types": {
+    "Personal commission / Illustration": "個人委託 / 插畫",
     "GUMI / Illustration": "GUMI / 插畫",
     "Snow Miku / Illustration": "雪未來 / 插畫",
     "Hatsune Miku / Illustration": "初音未來 / 插畫",
@@ -146,6 +178,7 @@
     "Nikki / Illustration": "暖暖 / 插畫"
   },
   "artworkTitles": {
+    "nanami-yumemi": "七海夢見",
     "rain-and-hydrangeas": "雨聲與紫陽花",
     "winter-midnight": "冬日午夜",
     "moonlight-and-osmanthus": "中秋明月 桂影嬋娟",
@@ -167,6 +200,7 @@
     "decorator": "DECORATOR"
   },
   "artworkNotes": {
+    "nanami-yumemi": "這次畫的是委託人提供的原創角色「七海夢見」。委託人希望她有一點「澀萌」的感覺。角色設計裡藏著不少魚的元素，連隨身的小物也是一條小魚。\n\n我從這條小魚想到水邊，提議讓她側身橫躺在水際，一部分身體浸在水裡。我讓衣襟大幅敞開，露出大半胸部，再把小魚放在恰好遮住乳點的位置。",
     "rain-and-hydrangeas": "參加 charaforio 舉辦的「GUMI 2027年公式カレンダーイラストコンテスト」的六月主題應徵作品。GUMI 俯身望向眼前的紫陽花，左手伸向花朵，右手撐著傘。雨才剛停，陽光從畫面右上方的天空灑落，想描繪雨後片刻的清新與寧靜。",
     "winter-midnight": "參加 piapro「SAPPORO❅雪ミクWAON 2027」卡面徵集的作品。札幌的某個雪夜，雪未來橫躺在水面上。水面倒映著星空，遠處的札幌電視塔和大樓隱約閃爍著光芒。",
     "moonlight-and-osmanthus": "2026 年中秋賀圖。Miku 在湖邊回眸微笑，手中的團扇遮住半張臉。遠方湖畔燈火通明，孔明燈點綴夜空，身旁的桂花枝上，花瓣正隨風飄落。",

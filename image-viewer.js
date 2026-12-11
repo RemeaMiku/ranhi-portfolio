@@ -29,9 +29,13 @@
     // Read on every click so expression B and the current language stay in sync.
     fullImage.src = image.dataset.fullSrc || image.src;
     fullImage.alt = image.alt;
-    const title = image.closest("article")?.querySelector("[data-artwork-title], h3, h2")
+    const songTitleId = image.closest(".song-process")?.querySelector("summary").getAttribute("aria-describedby");
+    const title = document.getElementById(songTitleId)
+      || image.closest("article")?.querySelector("[data-artwork-title], h3, h2")
       || image.closest("figure")?.querySelector("h4");
-    caption.textContent = title?.textContent.trim() || image.alt;
+    const stage = image.closest(".process-plates figure")?.querySelector("figcaption > span")
+      || image.closest(".process-review")?.querySelector("summary");
+    caption.textContent = stage ? [title?.textContent.trim(), stage.textContent].filter(Boolean).join(" · ") : title?.textContent.trim() || image.alt;
     document.documentElement.classList.add("image-viewer-open");
     viewer.showModal();
   }

@@ -20,6 +20,15 @@
     }
   }
 
+  for (const gate of records.querySelectorAll(".sensitive-work")) {
+    gate.addEventListener("toggle", () => {
+      if (!gate.open) return;
+      const image = gate.querySelector("[data-preview-src]");
+      if (!image.hasAttribute("src")) image.src = image.dataset.previewSrc;
+      image.hidden = false;
+    });
+  }
+
   if (typeof HTMLDialogElement === "undefined") return;
   const dialog = document.createElement("dialog");
   dialog.className = "work-dialog";
@@ -47,7 +56,10 @@
   function sync() {
     const next = works.get(location.hash);
     if (next === current) return;
-    if (current) current.article.hidden = true;
+    if (current) {
+      for (const gate of current.article.querySelectorAll(".sensitive-work[open]")) gate.open = false;
+      current.article.hidden = true;
+    }
     const previous = current;
     current = next;
     if (!next) {

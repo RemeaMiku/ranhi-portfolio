@@ -135,8 +135,9 @@
       element.lang = original ? element.dataset.originalTitleLang : localized ? language : "en";
     });
     document.querySelectorAll(".work-card").forEach((card) => {
-      if (card.querySelector("img").getAttribute("aria-hidden") === "true") return;
-      card.querySelector("img").alt = card.querySelector("h3").textContent + " — " + card.querySelector("p").textContent;
+      const image = card.querySelector("img");
+      if (!image || image.getAttribute("aria-hidden") === "true") return;
+      image.alt = card.querySelector("h3").textContent + " — " + card.querySelector("p").textContent;
     });
     document.querySelectorAll(".detail, .archive-card").forEach((article) => {
       const notes = article.querySelector(".notes p");
@@ -238,6 +239,14 @@
     Object.entries(simpleBindings).forEach(([selector, key]) => bind(selector, key));
     document.querySelectorAll("[data-i18n]").forEach((element) => {
       bindings.push({ element, key: element.dataset.i18n, prefix: "" });
+    });
+    document.querySelectorAll(".process-plates figure").forEach((figure) => {
+      const key = figure.querySelector("figcaption > span").dataset.i18n;
+      bindings.push({ element: figure.querySelector("img"), key, prefix: "", attribute: "alt" });
+    });
+    document.querySelectorAll(".process-review").forEach((review) => {
+      const key = review.querySelector("summary").dataset.i18n;
+      bindings.push({ element: review.querySelector("img"), key, prefix: "", attribute: "alt" });
     });
     bind(".navlinks", "navigation", "", "aria-label");
     bind("[data-language-select]", "language", "", "aria-label");

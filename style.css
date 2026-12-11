@@ -580,3 +580,23 @@ html[data-i18n-state="loading"] .hero-shade {
 
 /* Artwork attribution uses a quiet divider and a single line of text. */
 .series-credit { margin: 24px 0 0; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; line-height: 2; }
+
+/* Only an obscured derivative is available on the cover. */
+.sensitive-cover {
+  position: relative; isolation: isolate; display: grid; place-items: center;
+  width: 100%; aspect-ratio: 4961 / 3508; overflow: hidden;
+  background: #293144; text-align: center;
+}
+.sensitive-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; }
+.sensitive-cover > span {
+  margin: 12px; padding: 7px 13px; border-radius: 4px; background: #192232ec;
+  color: #fff; font-size: 14px; line-height: 1.5;
+}
+
+.commission-badge {
+  display: inline-block; padding: 4px 10px;
+  border: 1px solid #ac91c6; border-inline-start-width: 3px; border-radius: 3px;
+  background: #31283c; color: #f0dbfa;
+  font-size: 12px; font-weight: 600; line-height: 1.4; letter-spacing: .02em;
+}
+.work-card .commission-badge { margin-top: 6px; }

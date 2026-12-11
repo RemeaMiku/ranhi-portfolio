@@ -1,5 +1,36 @@
 {
   "ui": {
+    "commissionLabel": "Commissioned illustration",
+    "commissionWatermark": "Watermark: Ranhi",
+    "sensitiveWarning": "Suggestive content (NSFW)",
+    "sensitiveShow": "Show illustration",
+    "sensitiveHide": "Hide illustration",
+    "songVisualReferences": "I based the pose in part on the choreography in the song’s original Project DIVA video. For the background, I used the original song’s album artwork as a reference.",
+    "processCompositionAdjusted": "Composition sketch (revised)",
+    "processForegroundBackground": "Foreground and background",
+    "processCompositionGuide": "Composition study by Asahi Kuroi",
+    "processDecoratorAdvice": "Asahi suggested using the ribbons and twin tails to carry the eye outward from the figure in a radial composition.",
+    "processSketchReview": "Sketch feedback by Asahi Kuroi",
+    "processShadowReview": "Shading feedback by Asahi Kuroi",
+    "sketchReviewPose": "Place one twin tail in front and the other behind. Enlarge the hand reaching toward the viewer. The draw-over also suggests an alternative leg pose.",
+    "sketchReviewCostume": "Use the long hanging sleeves of a furisode. One background idea is to frame the top with cherry branches and leave open space below for falling petals.",
+    "shadowReviewForm": "Decide where the light comes from. Think of the head as a sphere and the hair as a shaped piece of cloth draped over it. Block in the broad light and shadow first.",
+    "shadowReviewFinish": "Keep the light direction consistent across the figure, then develop the deeper hair shadows, halftones and reflected light on the clothing. Try bolder colours while they are still easy to adjust.",
+    "processTitle": "Drawing process",
+    "processCompare": "Compare with earlier version",
+    "processComposition": "Composition sketch",
+    "processSketch": "Detailed sketch",
+    "processSketchRevised": "Revised sketch",
+    "processLine": "Line art",
+    "processFlat": "Local colours",
+    "processShadow": "Light and shadow",
+    "processShadowRevised": "Revised light and shadow",
+    "processRender": "Rendering",
+    "processBackground": "Background",
+    "processPolish": "Finishing touches",
+    "processFinal": "Finished illustration",
+    "processSketchChange": "The reaching hand is larger in the foreground. The cuffs and twin tails have new silhouettes.",
+    "processShadowChange": "Stronger shadows around the cap brim, gloves and sleeves give the lit and shaded planes clearer boundaries.",
     "historyTitle": "Earlier works",
     "historyOpen": "Open the sketchbook",
     "historyBack": "Back to works",
@@ -137,6 +168,7 @@
     "song02Note3": "kz (livetune) is one of my favourite producers. At university, whenever my club friends and I went out for karaoke, I’d put DECORATOR in the queue almost every time. I love the idea that even a quiet voice can reach someone who needs to hear it. Sometimes I wonder whether my drawings stand out. Then I imagine someone far away stopping to look at one, maybe even finding something in it they love. That thought keeps me drawing."
   },
   "types": {
+    "Personal commission / Illustration": "Personal commission / Illustration",
     "GUMI / Illustration": "GUMI / Illustration",
     "Snow Miku / Illustration": "Snow Miku / Illustration",
     "Hatsune Miku / Illustration": "Hatsune Miku / Illustration",
@@ -146,6 +178,7 @@
     "Nikki / Illustration": "Nikki / Illustration"
   },
   "artworkTitles": {
+    "nanami-yumemi": "七海梦见",
     "rain-and-hydrangeas": "Rain and Hydrangeas",
     "winter-midnight": "Winter Midnight",
     "moonlight-and-osmanthus": "Moonlight and Osmanthus",
@@ -167,6 +200,7 @@
     "decorator": "DECORATOR"
   },
   "artworkNotes": {
+    "nanami-yumemi": "The client asked me to draw their original character, 七海梦见, with a mix of cuteness and a little sensuality. Fish motifs run through her design, right down to the little fish she carries as an accessory.\n\nThat fish gave me the idea for the setting. I suggested drawing her lying on her side at the water’s edge, partly submerged. I drew her outfit wide open, leaving most of her chest bare, and positioned the little fish to cover her nipples.",
     "rain-and-hydrangeas": "My June entry for the “GUMI 2027年公式カレンダーイラストコンテスト” hosted on charaforio. GUMI bends down to look at the hydrangeas, reaching out with her left hand while holding an umbrella in her right. The rain has only just stopped, and sunlight streams in from the upper-right corner of the sky, capturing a quiet moment after the rain.",
     "winter-midnight": "My entry for the SAPPORO❅雪ミクWAON 2027 card illustration competition on piapro. Snow Miku lies on the water on a snowy night in Sapporo. Stars reflect on the surface, while the Sapporo TV Tower and distant buildings shimmer faintly in the background.",
     "moonlight-and-osmanthus": "Drawn for the 2026 Mid-Autumn Festival. Miku looks back with a smile beside a lake, her face half hidden behind a round fan. Lights line the far shore and sky lanterns dot the night sky, while petals drift from the osmanthus branches beside her.",

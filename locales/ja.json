@@ -1,5 +1,36 @@
 {
   "ui": {
+    "commissionLabel": "依頼イラスト",
+    "commissionWatermark": "透かしの署名：Ranhi",
+    "sensitiveWarning": "性的なニュアンスを含むイラスト（NSFW）",
+    "sensitiveShow": "作品を表示",
+    "sensitiveHide": "作品を隠す",
+    "songVisualReferences": "ポーズは『初音ミク -Project DIVA-』の楽曲PVの振り付けを一部参考にしました。背景は原曲のアルバムのジャケットを参考に描きました。",
+    "processCompositionAdjusted": "構図ラフ（修正後）",
+    "processForegroundBackground": "前景と背景",
+    "processCompositionGuide": "あさひクロイ先生による構図案",
+    "processDecoratorAdvice": "リボンとツインテールの流れを人物から外側へ広げ、放射状の構図にするというアドバイスをいただきました。",
+    "processSketchReview": "あさひクロイ先生のラフ添削",
+    "processShadowReview": "あさひクロイ先生の明暗添削",
+    "sketchReviewPose": "ツインテールは片方を手前、もう片方を奥に置き、こちらへ伸ばす手をもう少し大きくする。脚のポーズにも別案が描き添えられている。",
+    "sketchReviewCostume": "衣装の袖は振袖の形に。背景の上部には桜の枝を置き、下部には余白を残して、そこに花びらを散らす案。",
+    "shadowReviewForm": "まず光の向きを決める。頭を球体に、髪をその上にかぶせた形のある布に見立て、頭部全体の明暗を大きく捉える。",
+    "shadowReviewFinish": "全身の明暗を同じ光の向きでそろえてから、髪の深い影、服の中間調や反射光を描き込む。色は後から調整できるので、思い切って置いてよい。",
+    "processTitle": "制作過程",
+    "processCompare": "修正前と比較",
+    "processComposition": "構図ラフ",
+    "processSketch": "詳細ラフ",
+    "processSketchRevised": "詳細ラフ（修正後）",
+    "processLine": "線画",
+    "processFlat": "下塗り",
+    "processShadow": "明暗の塗り分け",
+    "processShadowRevised": "明暗の塗り分け（修正後）",
+    "processRender": "描き込み",
+    "processBackground": "背景",
+    "processPolish": "仕上げ",
+    "processFinal": "完成イラスト",
+    "processSketchChange": "手を画面の手前へ大きく伸ばし、袖口とツインテールの輪郭も調整。",
+    "processShadowChange": "帽子のつばや手袋、袖の落ち影がはっきりし、光と影の境界が明確に。",
     "historyTitle": "これまでの作品",
     "historyOpen": "昔の画集を開く",
     "historyBack": "作品一覧に戻る",
@@ -137,6 +168,7 @@
     "song02Note3": "kz（livetune）さんは昔から大好きなボカロPのひとり。大学時代、サークルの友達とカラオケに行くと、決まってといっていいほど「DECORATOR」を入れていました。どんなに小さな声でも、それを必要としている誰かに届く。そんなふうに思わせてくれる曲です。自分の絵が特別に目を引くものでなくても、どこかで誰かがふと手を止めて、好きになってくれるかもしれない。そう思うと、また描きたくなります。"
   },
   "types": {
+    "Personal commission / Illustration": "個人依頼 / イラスト",
     "GUMI / Illustration": "GUMI / イラスト",
     "Snow Miku / Illustration": "雪ミク / イラスト",
     "Hatsune Miku / Illustration": "初音ミク / イラスト",
@@ -146,6 +178,7 @@
     "Nikki / Illustration": "ニキ / イラスト"
   },
   "artworkTitles": {
+    "nanami-yumemi": "七海夢見",
     "rain-and-hydrangeas": "雨音と紫陽花",
     "winter-midnight": "Winter Midnight",
     "moonlight-and-osmanthus": "中秋の月、桂花の舞う夜",
@@ -167,6 +200,7 @@
     "decorator": "DECORATOR"
   },
   "artworkNotes": {
+    "nanami-yumemi": "ご依頼いただいたのは、依頼主さんのオリジナルキャラクター「七海夢見」です。可愛さの中にほんのり色っぽさも感じられる絵、というご希望でした。デザインのあちこちに魚のモチーフがあり、小物も一匹の小さな魚です。\n\nその小魚から水辺を思い浮かべ、体の一部を水に浸して横たわる構図を提案しました。衣装の胸元を大きく開けて胸の大部分を見せつつ、乳首がちょうど隠れる位置に小魚を配置しました。",
     "rain-and-hydrangeas": "charaforioで開催された「GUMI 2027年公式カレンダーイラストコンテスト」の6月枠に応募した作品です。雨が上がったばかりの紫陽花のそばで、GUMIが右手で傘を差し、身をかがめて花を見つめながら左手を伸ばしています。画面右上の空から差し込む陽の光で、雨上がりのひとときを描きました。",
     "winter-midnight": "piaproの「SAPPORO❅雪ミクWAON 2027」カードイラスト募集に応募した作品です。雪の降る札幌の夜、水面に横たわる雪ミクを描きました。水面には星空が映り、遠くにはさっぽろテレビ塔やビルの明かりがかすかにきらめいています。",
     "moonlight-and-osmanthus": "2026年の中秋節に合わせて描いたイラストです。湖畔でミクが丸い扇に顔を半分隠し、振り返って微笑んでいます。対岸には明かりが灯り、夜空には孔明灯が浮かんでいます。そばのモクセイの枝からは、花びらが風に乗って舞い落ちています。",
