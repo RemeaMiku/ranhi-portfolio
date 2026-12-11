@@ -150,12 +150,6 @@ html.work-detail-open { overflow: hidden; scrollbar-gutter: stable; }
   .work-dialog .detail-image img { max-height: 62dvh; }
 }
 
-.gallery-edition .thumb { position: relative; }
-.process-badge {
-  position: absolute; inset-inline-start: 10px; bottom: 10px; padding: 4px 10px;
-  border: 1px solid var(--edition-foil); border-radius: 4px; background: #18232f;
-  color: var(--edition-foil); font-size: 13px; line-height: 1.5;
-}
 .commission-panel { min-width: 0; align-self: start; }
 .sensitive-work summary { color: #c8f4e9; cursor: pointer; }
 .sensitive-work summary::marker { content: ""; }

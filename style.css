@@ -593,10 +593,12 @@ html[data-i18n-state="loading"] .hero-shade {
   color: #fff; font-size: 14px; line-height: 1.5;
 }
 
-.commission-badge {
+.commission-badge, .process-badge {
   display: inline-block; padding: 4px 10px;
   border: 1px solid #ac91c6; border-inline-start-width: 3px; border-radius: 3px;
   background: #31283c; color: #f0dbfa;
   font-size: 12px; font-weight: 600; line-height: 1.4; letter-spacing: .02em;
 }
-.work-card .commission-badge { margin-top: 6px; }
+.process-badge { border-color: #84b6af; background: #1d3539; color: #c8f4e9; }
+.work-card :is(.commission-badge, .process-badge) { margin-top: 6px; }
+.work-card .process-badge + p { margin-top: 6px; }
