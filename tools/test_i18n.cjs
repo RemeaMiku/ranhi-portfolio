@@ -262,6 +262,10 @@ async function main() {
       assert.deepEqual(detailTitles.slice().sort(), portfolioTitles.sort());
       assert.deepEqual(galleryLinks.map(match => match[1]), detailTitles);
       const editions = [];
+      const variantIds = [...html.matchAll(/<article class="detail[^"]*" id="([^"]+)">([\s\S]*?)<\/article>/g)]
+        .filter(([, , detail]) => detail.includes("data-variant-switcher="))
+        .map(([, id]) => id);
+      const markedVariants = [];
       for (const [, id, card] of galleryLinks) {
         if (card.includes('class="sensitive-cover"')) {
           assert.ok(card.includes('data-i18n="sensitiveWarning"') && card.includes("/blurred.webp") && !/\/(preview|display)\.webp/.test(card), id);
@@ -270,7 +274,9 @@ async function main() {
         }
         assert.ok(card.includes('<h3 data-artwork-title="' + id + '"'), id);
         if (card.includes('data-i18n="anniversaryCollection"')) editions.push(id);
+        if (card.includes('data-i18n="variantLabel"')) markedVariants.push(id);
       }
+      assert.deepEqual(markedVariants, variantIds, "Gallery badges must match the expression switchers");
       const specialDetails = [...html.matchAll(/<article class="detail detail--anniversary" id="([^"]+)"/g)];
       assert.deepEqual(editions, specialDetails.map(match => match[1]));
       assert.ok(!html.includes('<p lang="zh-CN">中秋明月 桂影婵娟</p>'));

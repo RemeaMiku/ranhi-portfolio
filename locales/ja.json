@@ -1,6 +1,7 @@
 {
   "ui": {
     "commissionLabel": "依頼イラスト",
+    "variantLabel": "表情差分",
     "commissionWatermark": "透かしの署名：Ranhi",
     "sensitiveWarning": "性的なニュアンスを含むイラスト（NSFW）",
     "sensitiveShow": "作品を表示",

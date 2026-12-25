@@ -1,6 +1,7 @@
 {
   "ui": {
     "commissionLabel": "Commissioned illustration",
+    "variantLabel": "Alternate expressions",
     "commissionWatermark": "Watermark: Ranhi",
     "sensitiveWarning": "Suggestive content (NSFW)",
     "sensitiveShow": "Show illustration",

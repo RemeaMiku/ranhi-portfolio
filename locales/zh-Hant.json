@@ -1,6 +1,7 @@
 {
   "ui": {
     "commissionLabel": "插畫委託",
+    "variantLabel": "表情差分",
     "commissionWatermark": "浮水印署名：Ranhi",
     "sensitiveWarning": "含暗示性畫面（NSFW）",
     "sensitiveShow": "顯示作品",
