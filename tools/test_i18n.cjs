@@ -231,7 +231,7 @@ async function main() {
     assert.ok(html.includes('>THANK YOU</small>'));
     assert.ok(html.includes('html[data-i18n-state="loading"] body { visibility: hidden; }'));
     assert.ok(/<script src="(?:\.\.\/)?i18n\.js\?v=[^"]+"><\/script>/.test(html), "Locale boot must run before the body");
-    assert.equal((html.match(/data-last-updated datetime="2026-12-12"/g) || []).length, 1);
+    assert.equal((html.match(/data-last-updated datetime="2026-12-26"/g) || []).length, 1);
     for (const [, key] of html.matchAll(/data-i18n="([^"]+)"/g)) assert.ok(resources.en.ui[key], key);
     for (const [, key] of html.matchAll(/data-page-(?:title|description)="([^"]+)"/g)) assert.ok(resources.en.ui[key], key);
     for (const [, asset] of html.matchAll(/(?:src|href)="([^"#]+)"/g)) {
@@ -281,7 +281,7 @@ async function main() {
         assert.ok(resources.en.types[type], "Unmapped work category: " + type);
       }
       for (const [, id] of html.matchAll(/<article class="detail" id="([^"]+)"/g)) assert.ok(resources.en.artworkNotes[id], id);
-      assert.equal((html.match(/role="switch"/g) || []).length, 3);
+      assert.equal((html.match(/role="switch"/g) || []).length, 4);
       assert.ok(!html.includes("aria-pressed="));
       for (const [, asset] of html.matchAll(/data-image-[ab]="([^"]+)"/g)) assert.ok(fs.existsSync(path.resolve(path.dirname(pageFile), asset)), asset);
     }
@@ -291,7 +291,7 @@ async function main() {
   const works = fs.readFileSync(path.join(root, "works/index.html"), "utf8");
   const homeIds = [...home.matchAll(/data-artwork-title="([^"]+)"/g)].map((match) => match[1]);
   const workIds = [...works.matchAll(/data-artwork-title="([^"]+)"/g)].map((match) => match[1]);
-  assert.deepEqual(workIds.slice(0, 3), ["nanami-yumemi", "decorator", "nikki-birthday"]);
+  assert.deepEqual(workIds.slice(0, 4), ["kagura-mea-christmas", "nanami-yumemi", "decorator", "nikki-birthday"]);
   assert.deepEqual(homeIds, workIds.slice(0, 4), "Home always shows the latest four works");
   assert.equal(resources.ja.artworkTitles["rain-and-hydrangeas"], "雨音と紫陽花");
   assert.ok(works.includes("2564 × 1520 px"));
