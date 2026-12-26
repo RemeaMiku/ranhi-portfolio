@@ -289,7 +289,7 @@ async function main() {
       for (const [, id] of html.matchAll(/<article class="detail" id="([^"]+)"/g)) assert.ok(resources.en.artworkNotes[id], id);
       assert.equal((html.match(/role="switch"/g) || []).length, 4);
       assert.ok(!html.includes("aria-pressed="));
-      for (const [, asset] of html.matchAll(/data-image-[ab]="([^"]+)"/g)) assert.ok(fs.existsSync(path.resolve(path.dirname(pageFile), asset)), asset);
+      for (const [, asset] of html.matchAll(/data-image-[ab]="([^"]+)"/g)) assert.ok(fs.existsSync(path.resolve(path.dirname(pageFile), asset.split(/[?#]/)[0])), asset);
     }
   }
   assert.ok(!source.includes('bind(".miku-signature'));
@@ -299,6 +299,10 @@ async function main() {
   const workIds = [...works.matchAll(/data-artwork-title="([^"]+)"/g)].map((match) => match[1]);
   assert.deepEqual(workIds.slice(0, 4), ["kagura-mea-christmas", "nanami-yumemi", "decorator", "nikki-birthday"]);
   assert.deepEqual(homeIds, workIds.slice(0, 4), "Home always shows the latest four works");
+  const variantCards = html => [...html.matchAll(/<a class="[^"]*work-card[^"]*" href="(?:works\/)?#([^"]+)">([\s\S]*?)<\/a>/g)]
+    .filter(([, , card]) => card.includes('data-i18n="variantLabel"'))
+    .map(([, id]) => id);
+  assert.deepEqual(variantCards(home), variantCards(works).filter(id => homeIds.includes(id)), "Home and gallery expression badges must match");
   assert.equal(resources.ja.artworkTitles["rain-and-hydrangeas"], "雨音と紫陽花");
   assert.ok(works.includes("2564 × 1520 px"));
   for (const resource of Object.values(resources)) {

@@ -602,4 +602,4 @@ html[data-i18n-state="loading"] .hero-shade {
 .process-badge { border-color: #84b6af; background: #1d3539; color: #c8f4e9; }
 .variant-badge { border-color: #d1ac70; background: #3a3024; color: #ffe4b3; }
 .work-card :is(.commission-badge, .process-badge, .variant-badge) { margin-top: 6px; }
-.work-card .process-badge + p { margin-top: 6px; }
+.work-card :is(.process-badge, .variant-badge) + p { margin-top: 6px; }
